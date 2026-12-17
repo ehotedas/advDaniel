@@ -10,8 +10,10 @@
 <meta property="og:locale" content="pt_BR">
 <meta property="og:title" content="Daniel Dantas Advocacia">
 <meta property="og:image" content="assets/banner.png">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.png" type="image/png">
 <link rel="stylesheet" href="estilos.css">
+<!-- Ajuste do monograma DD (imagem): mantém a proporção sem distorcer -->
+<style>img.monograma, img.retrato__dd { object-fit: contain; }</style>
 <!-- A classe "js" só liga os efeitos de rolagem quando o JavaScript está ativo -->
 <script>document.documentElement.classList.add("js")</script>
 <script src="conteudo.js" defer></script>
@@ -20,7 +22,7 @@
 <body>
 <a class="pular" href="#principal">Pular para o conteúdo</a>
 
-<!-- Ícones e monograma reutilizáveis (SVG) -->
+<!-- Ícones reutilizáveis (SVG). O monograma DD agora é a imagem logo-dd.png -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
  <symbol id="monograma" viewBox="0 0 48 40"><g fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 6V34H18C28 34 33 28 33 20C33 12 28 6 18 6Z"/><path d="M40 6V34H30C20 34 15 28 15 20C15 12 20 6 30 6Z"/></g></symbol>
  <symbol id="i-trabalhista" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="16" width="36" height="24" rx="3"/><path d="M18 16v-4a3 3 0 0 1 3-3h6a3 3 0 0 1 3 3v4M6 27h36M21 24h6v6h-6z"/></g></symbol>
@@ -32,7 +34,7 @@
 <header class="topo" id="topo">
  <div class="recipiente topo__in">
   <a class="marca" href="#inicio" aria-label="Daniel Dantas Advocacia, ir ao início">
-   <svg class="monograma" aria-hidden="true"><use href="#monograma"/></svg>
+   <img class="monograma" src="logo-dd.png" alt="">
    <span><strong data-texto="advogado.nome"></strong><small>Advocacia</small></span>
   </a>
   <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu"><span class="sr">Menu</span><i aria-hidden="true"></i></button>
@@ -66,7 +68,7 @@
    </div>
    <figure class="retrato revelar">
     <div class="retrato__arco">
-     <svg class="retrato__dd" aria-hidden="true"><use href="#monograma"/></svg>
+     <div class="retrato__dd" aria-hidden="true" style="background:url(logo-dd.png) center/contain no-repeat"></div>
 
      <img src="Daniel-Dantas.png" alt="" width="800" height="1000" fetchpriority="high" onerror="this.remove()">
     </div>
@@ -83,7 +85,7 @@
   </div>
  </section>
 
- <!-- DEMONSTRAÇÃO: números fictícios só para ver o layout. Desligue com exibir:false em conteudo.js -->
+ <!-- Numeros -->
  <section id="resultados" class="secao secao--azul2" aria-labelledby="t-res" hidden>
   <div class="recipiente">
    <header class="cab revelar"><h2 id="t-res" data-texto="resultados.titulo"></h2> </header>
@@ -119,7 +121,7 @@
 
 <footer class="rodape">
  <div class="recipiente">
-  <div class="rodape__marca"><svg class="monograma" aria-hidden="true"><use href="#monograma"/></svg><p><strong data-texto="site.nome"></strong><br><span data-texto="advogado.oab"></span></p></div>
+  <div class="rodape__marca"><img class="monograma" src="logo-dd.png" alt=""><p><strong data-texto="site.nome"></strong><br><span data-texto="advogado.oab"></span></p></div>
   <p class="aviso" data-texto="rodape.aviso"></p>
   <p class="rodape__fim"><span id="ano"></span> <span data-texto="site.nome"></span>. Todos os direitos reservados. <button type="button" class="link" id="abrir-priv">Política de privacidade</button></p>
  </div>
