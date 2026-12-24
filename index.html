@@ -16,7 +16,7 @@
 <style>img.monograma, img.retrato__dd { object-fit: contain; }</style>
 <!-- A classe "js" só liga os efeitos de rolagem quando o JavaScript está ativo -->
 <script>document.documentElement.classList.add("js")</script>
-<script src="conteudo.js" defer></script>
+<script src="conteudo.js?v=20261224" defer></script>
 <script src="script.js" defer></script>
 </head>
 <body>
@@ -123,11 +123,16 @@
  <div class="recipiente">
   <div class="rodape__marca"><img class="monograma" src="logo-dd.png" alt=""><p><strong data-texto="site.nome"></strong><br><span data-texto="advogado.oab"></span></p></div>
   <p class="aviso" data-texto="rodape.aviso"></p>
-  <p class="rodape__fim"><span id="ano"></span> <span data-texto="site.nome"></span>. Todos os direitos reservados. <button type="button" class="link" id="abrir-priv">Política de privacidade</button></p>
+  <p class="rodape__fim"><span id="ano"></span> <span data-texto="site.nome"></span>. Todos os direitos reservados. <button type="button" class="link" id="abrir-priv">Política de privacidade</button> · <button class="link" id="preferencias">Preferências de cookies</button></p>
  </div>
 </footer>
 
 <dialog id="priv" aria-labelledby="priv-t"><h2 id="priv-t" data-texto="privacidade.titulo"></h2><div id="priv-corpo"></div><button type="button" class="botao botao--peq" id="fechar-priv">Fechar</button></dialog>
 <noscript><p style="padding:2rem;text-align:center">Ative o JavaScript para visualizar o conteúdo deste site.</p></noscript>
+<aside hidden id="escolha-ads" aria-label="Cookies de publicidade" style="position:fixed;bottom:1rem;left:1rem;right:1rem;margin:auto;max-width:640px;max-height:70vh;overflow:auto;z-index:9999;background:white;color:#16263a;padding:18px;box-shadow:0 4px 24px #0004;border-radius:10px">
+<p>Podemos usar cookies do Google Ads para relacionar visitas e cliques no WhatsApp aos anúncios? O conteúdo das mensagens não é enviado ao Google por esta medição. Você pode mudar sua escolha no rodapé.</p>
+<button type="button" class="link" id="ler-politica">Política de privacidade</button><br><button class="botao botao--peq" id="recusar">Recusar</button> <button class="botao botao--peq" id="medir">Aceitar</button>
+</aside>
+<script defer src="conversao.js"></script>
 </body>
 </html>

@@ -93,8 +93,8 @@ const CONTEUDO = {
     titulo: "Política de privacidade",
     secoes: [
       { t: "Quem somos", x: "Este site é mantido por Daniel Dantas Advocacia (" + OAB + "), responsável pelo tratamento dos dados descritos aqui, nos termos da Lei Geral de Proteção de Dados (Lei nº 13.709/2018)." },
-      { t: "Dados coletados", x: "O site não possui formulários nem área de login e não coleta dados diretamente. Ao usar o botão de WhatsApp ou o e-mail, você inicia uma conversa por serviço de terceiros, sujeito também às políticas desses serviços." },
-      { t: "Cookies e acessos", x: "O site não usa cookies de rastreamento nem ferramentas de análise de audiência. A hospedagem pode registrar dados técnicos de acesso, como endereço IP e horário, por motivos de segurança e funcionamento." },
+      { t: "Dados coletados", x: "O site não possui formulários nem área de login. Ao usar o botão de WhatsApp ou o e-mail, você inicia uma conversa por serviço de terceiros, sujeito também às políticas desses serviços." },
+      { t: "Cookies e acessos", x: "Com sua autorização, o Google Ads recebe dados de visita, identificadores de anúncios e eventos de clique no WhatsApp para medir resultados, usando cookies. Não enviamos o conteúdo das conversas nessa medição. Guardamos a escolha neste navegador. Para alterar ou retirar a autorização para medições futuras, use Preferências de cookies no rodapé. A hospedagem pode registrar dados técnicos de acesso, como endereço IP e horário, por motivos de segurança e funcionamento." },
       { t: "Finalidade", x: "Os dados que você enviar serão usados para responder ao seu contato e, havendo contratação, para a prestação dos serviços advocatícios, sob sigilo profissional." },
       { t: "Seus direitos", x: "Você pode solicitar confirmação do tratamento, acesso, correção ou eliminação dos seus dados, conforme o art. 18 da LGPD, pelos canais de contato deste site." }
     ]
