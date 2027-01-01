@@ -54,6 +54,8 @@ p{margin:0 0 1rem;max-width:62ch} a{color:inherit}
 .curva--2{stroke-width:.9;opacity:.28;animation-duration:5.5s;animation-delay:.8s}
 @keyframes desenhar{to{stroke-dashoffset:0}}
 .hero__grade{position:relative;display:grid;gap:3.5rem;align-items:center}
+.identidade{color:#edc887;font-weight:600;margin-bottom:1rem}
+.independencia{margin-top:1rem;font-size:1rem;line-height:1.55;color:#f7f1e8}
 .lead{font-size:1.2rem;color:rgba(247,241,232,.85)}
 .retrato{position:relative;margin:0 auto 1.6rem;width:min(100%,360px)}
 .retrato::before{content:"";position:absolute;inset:-14px -14px 14px 14px;border:1px solid rgba(212,160,68,.35);border-radius:999px 999px 4px 4px}

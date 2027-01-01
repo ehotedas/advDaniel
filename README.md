@@ -11,7 +11,7 @@ Página única em HTML, CSS e JavaScript puros. Sem frameworks e sem etapa de bu
 
 ## Como preencher
 1. Copie `foto.jpg` (ideal 800×1000 px, até ~200 KB) e `banner.png` para `assets/`. O banner é usado como imagem de compartilhamento; o rosto não recebe filtros nem cortes além do enquadramento (`--foto-posicao` em `estilos.css`).
-2. Em `conteudo.js`, contato, endereço e horário já são os reais. O número da **OAB** ainda é fictício: troque antes de publicar. `whatsappNumero` leva só dígitos, por exemplo `5584986633251`. Se ficar vazio, o botão leva à seção de contato.
+2. Em `conteudo.js`, contato, endereço e horário já são os reais. Confira a inscrição da OAB ao atualizar os dados do advogado. `whatsappNumero` leva só dígitos, por exemplo `5584986633251`. Se ficar vazio, o botão leva à seção de contato.
 3. Se mudar o título ou a descrição em `conteudo.js`, repita em `index.html` (robôs sem JavaScript leem só o HTML).
 
 ## Testar
@@ -27,7 +27,7 @@ O texto evita promessa de resultado, gratuidade, preços, depoimentos e números
 No computador, a rolagem do mouse passa de seção em seção (bloco "Rolagem por seção" no final de `script.js` e de `estilos.css`). Para rolagem livre, apague os dois blocos.
 
 ## Bloco de números (demonstração)
-A seção "Nossa atuação em números" usa dados fictícios e serve só para ver o layout. **Não publique.** Para removê-la, use `exibir: false` em `resultados` no `conteudo.js`.
+A seção está desativada e os dados de demonstração foram removidos.
 
 ## Textura
 As seções azuis têm linhas douradas muito finas (variáveis `--textura` e `--textura2` no topo de `estilos.css`). Para deixá-las mais ou menos visíveis, mude o `.05`; para remover, troque as duas variáveis por `none`.

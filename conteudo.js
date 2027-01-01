@@ -1,6 +1,4 @@
 /* =========================================================
-   ATENÇÃO: contato, endereço e horário já são os dados reais.
-   O número da OAB abaixo ainda é FICTÍCIO: substitua antes de publicar.
    conteudo.js — TODOS os textos e contatos do site ficam aqui.
    Edite apenas o que está entre aspas. Campos com "[PREENCHER...]"
    aparecem em itálico no site até serem substituídos.
@@ -9,7 +7,7 @@
    ou números de causas e clientes.
    ========================================================= */
 const NOME = "Daniel Dantas";
-const OAB = "OAB/RN 10253"; // 
+const OAB = "OAB/RN 10253";
 
 const CONTEUDO = {
   site: {
@@ -54,13 +52,9 @@ const CONTEUDO = {
 
   // MODELO DE LAYOUT COM NÚMEROS 
   resultados: {
-    exibir: true, 
+    exibir: false,
     titulo: "Nossa atuação em números",
-    itens: [
-      { valor: 2300000, prefixo: "R$ ", sufixo: "+", rotulo: "Recuperados aos trabalhadores" },
-      { valor: 94, sufixo: "%", rotulo: "De sucesso em acordos na Justiça" },
-      { valor: 2500, sufixo: "+", rotulo: "Trabalhadores representados" }
-    ]
+    itens: []
   },
 
   atendimento: {
